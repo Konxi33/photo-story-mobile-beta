@@ -1,3 +1,6 @@
+> **【兼容镜像 · 2026-12】** 手机内测版新家是 **[photo-story-beta](https://github.com/Konxi33/photo-story-beta)**（tag 以 `.m` 结尾，如 `v0.4.0.0.m`）。
+> 本仓仅用于旧版手机内测客户端收到过渡更新（`v0.4.0.0.m`），之后由新包自动读取统一仓；正式版在 photo-story。历史包保留。
+
 # 照片故事 · 内测版
 
 这个仓库只放**内测版**（版本号第二段大于 0），正式版在 [photo-story](https://github.com/Konxi33/photo-story)。
